@@ -1,5 +1,6 @@
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
 
 import { DatabaseSchema } from "./schema.js";
 
@@ -20,8 +21,14 @@ async function main(): Promise<void> {
   console.log("database.json valido.");
 }
 
-void main().catch((error: unknown) => {
-  console.error("Falha ao validar o database.json.");
-  console.error(error);
-  process.exitCode = 1;
-});
+const isCliEntryPoint =
+  process.argv[1] !== undefined &&
+  import.meta.url === pathToFileURL(process.argv[1]).href;
+
+if (isCliEntryPoint) {
+  void main().catch((error: unknown) => {
+    console.error("Falha ao validar o database.json.");
+    console.error(error);
+    process.exitCode = 1;
+  });
+}

@@ -10,10 +10,12 @@
           "eventos": [
             {
               "nome": "Security Leaders Fortaleza",
-              "data": ["23"],
               "url": "https://securityleaders.com.br/eventos/security-leaders-fortaleza-2026/",
               "cidade": "Fortaleza",
-              "tipo": "presencial"
+              "tipo": "presencial",
+              "data": [
+                "23"
+              ]
             }
           ]
         },
@@ -23,11 +25,15 @@
           "eventos": [
             {
               "nome": "Siará Tech Summit",
-              "data": ["8", "9", "10"],
               "url": "https://stssebrae.com.br/",
               "cidade": "Fortaleza",
               "tipo": "presencial",
-              "comunidade": "Sebrae"
+              "comunidade": "Sebrae",
+              "data": [
+                "8",
+                "9",
+                "10"
+              ]
             }
           ]
         },
@@ -37,10 +43,13 @@
           "eventos": [
             {
               "nome": "RPA & AI Tech Fortaleza",
-              "data": ["12", "13"],
               "url": "https://iimainfo.com.br/2026-rpa-ai-tech-fortaleza/",
               "cidade": "Fortaleza",
-              "tipo": "presencial"
+              "tipo": "presencial",
+              "data": [
+                "12",
+                "13"
+              ]
             }
           ]
         },
@@ -50,11 +59,15 @@
           "eventos": [
             {
               "nome": "XV Connepi",
-              "data": ["9", "10", "11"],
               "url": "https://www.even3.com.br/connepi-fortaleza-2026/",
               "cidade": "Fortaleza",
               "tipo": "presencial",
-              "comunidade": "IFCE"
+              "comunidade": "IFCE",
+              "data": [
+                "9",
+                "10",
+                "11"
+              ]
             }
           ]
         }

@@ -1,5 +1,6 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
 
 import { parseDatabase } from "./schema.js";
 import { renderReadme } from "./templates/readme.template.js";
@@ -22,8 +23,14 @@ async function main(): Promise<void> {
   console.log("README.md gerado com sucesso.");
 }
 
-void main().catch((error: unknown) => {
-  console.error("Falha ao gerar README.md.");
-  console.error(error);
-  process.exitCode = 1;
-});
+const isCliEntryPoint =
+  process.argv[1] !== undefined &&
+  import.meta.url === pathToFileURL(process.argv[1]).href;
+
+if (isCliEntryPoint) {
+  void main().catch((error: unknown) => {
+    console.error("Falha ao gerar README.md.");
+    console.error(error);
+    process.exitCode = 1;
+  });
+}

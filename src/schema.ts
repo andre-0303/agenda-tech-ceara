@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-const MESES = [
+export const MESES = [
   "janeiro",
   "fevereiro",
   "marco",

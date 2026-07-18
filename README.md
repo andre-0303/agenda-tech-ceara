@@ -47,7 +47,7 @@ O `src/db/database.json` é a fonte única da verdade. O README atual e um event
 
 ## Status do banco
 
-Atualmente o projeto lista 4 evento(s) agendado(s) e 0 item(ns) em TBA.
+Atualmente o projeto lista 5 evento(s) agendado(s) e 0 item(ns) em TBA.
 
 ## Próximos eventos
 
@@ -63,6 +63,7 @@ Atualmente o projeto lista 4 evento(s) agendado(s) e 0 item(ns) em TBA.
 
 ### Novembro
 
+- **[Abrint Nordeste 2026](https://abrint.com.br/eventos/abrint-nordeste-2026/)** — dia 05 ![presencial](https://img.shields.io/badge/presencial-2563EB?style=flat-square) · Fortaleza · Abrint
 - **[RPA & AI Tech Fortaleza](https://iimainfo.com.br/2026-rpa-ai-tech-fortaleza/)** — dia 12, 13 ![presencial](https://img.shields.io/badge/presencial-2563EB?style=flat-square) · Fortaleza
 
 ### Dezembro

@@ -42,6 +42,16 @@
           "arquivado": false,
           "eventos": [
             {
+              "nome": "Abrint Nordeste 2026",
+              "url": "https://abrint.com.br/eventos/abrint-nordeste-2026/",
+              "tipo": "presencial",
+              "cidade": "Fortaleza",
+              "comunidade": "Abrint",
+              "data": [
+                "05"
+              ]
+            },
+            {
               "nome": "RPA & AI Tech Fortaleza",
               "url": "https://iimainfo.com.br/2026-rpa-ai-tech-fortaleza/",
               "cidade": "Fortaleza",

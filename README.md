@@ -45,7 +45,27 @@ O `src/db/database.json` é a fonte única da verdade. O README atual e um event
 
 ## Status do banco
 
-Ainda sem eventos publicados no banco inicial.
+Atualmente o projeto lista 4 evento(s) agendado(s) e 0 item(ns) em TBA.
+
+## Próximos eventos
+
+## 2026
+
+### Setembro
+
+- **[Security Leaders Fortaleza](https://securityleaders.com.br/eventos/security-leaders-fortaleza-2026/)** — dia 23 ![presencial](https://img.shields.io/badge/presencial-2563EB?style=flat-square) · Fortaleza
+
+### Outubro
+
+- **[Siará Tech Summit](https://stssebrae.com.br/)** — dia 8, 9, 10 ![presencial](https://img.shields.io/badge/presencial-2563EB?style=flat-square) · Fortaleza · Sebrae
+
+### Novembro
+
+- **[RPA & AI Tech Fortaleza](https://iimainfo.com.br/2026-rpa-ai-tech-fortaleza/)** — dia 12, 13 ![presencial](https://img.shields.io/badge/presencial-2563EB?style=flat-square) · Fortaleza
+
+### Dezembro
+
+- **[XV Connepi](https://www.even3.com.br/connepi-fortaleza-2026/)** — dia 9, 10, 11 ![presencial](https://img.shields.io/badge/presencial-2563EB?style=flat-square) · Fortaleza · IFCE
 
 ## Quero contribuir com um evento
 
@@ -70,8 +90,3 @@ Veja [`docs/SETUP.md`](docs/SETUP.md) para instalação, scripts disponíveis e 
 ## Licença
 
 MIT
-
-## Autores
-
-- [André Bandeira](https://github.com/andre-0303)
-- [Marcos Antônio](https://github.com/Marcossousadev)

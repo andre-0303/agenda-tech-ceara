@@ -1,0 +1,124 @@
+name: "💙 Criar Evento — Presencial"
+description: Cadastrar um evento presencial que acontece no Ceará.
+title: "[Evento] "
+labels: ["evento", "presencial"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Preencha os campos abaixo. Veja as regras de curadoria em [`docs/CONTRIBUINDO.md`](../../blob/main/docs/CONTRIBUINDO.md) antes de enviar.
+
+  - type: input
+    id: nome
+    attributes:
+      label: Nome do evento
+      placeholder: "CaririJS Meetup #12"
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Link oficial
+      description: Página de inscrição, site do evento ou post oficial da comunidade.
+      placeholder: "https://example.com/evento"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: cidade
+    attributes:
+      label: Cidade
+      description: Se a cidade não estiver na lista, escolha "Outra" e preencha o campo abaixo.
+      options:
+        - Fortaleza
+        - Caucaia
+        - Juazeiro do Norte
+        - Maracanaú
+        - Sobral
+        - Crato
+        - Itapipoca
+        - Maranguape
+        - Iguatu
+        - Quixadá
+        - Canindé
+        - Aquiraz
+        - Pacatuba
+        - Pacajus
+        - Horizonte
+        - Crateús
+        - Russas
+        - Aracati
+        - Tianguá
+        - Baturité
+        - Eusébio
+        - Quixeramobim
+        - Outra
+    validations:
+      required: true
+
+  - type: input
+    id: cidade-outra
+    attributes:
+      label: "Se escolheu \"Outra\": qual cidade?"
+      placeholder: "Ex: Limoeiro do Norte"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: mes
+    attributes:
+      label: Mês
+      options:
+        - Janeiro
+        - Fevereiro
+        - Março
+        - Abril
+        - Maio
+        - Junho
+        - Julho
+        - Agosto
+        - Setembro
+        - Outubro
+        - Novembro
+        - Dezembro
+    validations:
+      required: true
+
+  - type: input
+    id: dias
+    attributes:
+      label: Dia(s) do mês
+      description: 'Para eventos de mais de um dia, separe por vírgula. Ex: "17" ou "17,18,19".'
+      placeholder: "17"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: ano
+    attributes:
+      label: Ano
+      options:
+        - "2026"
+        - "2027"
+        - "2028"
+    validations:
+      required: true
+
+  - type: input
+    id: comunidade
+    attributes:
+      label: Comunidade organizadora (opcional)
+      placeholder: "CaririJS"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmacao
+    attributes:
+      label: Confirmação
+      options:
+        - label: O evento tem relação com tecnologia e acontece no Ceará (ou é organizado por uma comunidade cearense).
+          required: true
+        - label: O link informado leva a uma página oficial do evento.
+          required: true

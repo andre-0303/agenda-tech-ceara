@@ -1,0 +1,38 @@
+name: "🗑️ Deletar Evento"
+description: Pedir a remoção de um evento já cadastrado na agenda.
+title: "[Deletar] "
+labels: ["deletar-evento"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use este template para pedir a remoção de um evento existente. Informe o nome **exatamente** como aparece no [`README.md`](../../blob/main/README.md).
+
+  - type: input
+    id: nome
+    attributes:
+      label: Nome exato do evento
+      placeholder: "CaririJS Meetup #12"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: motivo
+    attributes:
+      label: Motivo
+      options:
+        - Evento cancelado
+        - Evento duplicado
+        - Dado incorreto (nome, data, link ou cidade errados)
+        - Não tem relação com tecnologia
+        - Outro
+    validations:
+      required: true
+
+  - type: textarea
+    id: detalhes
+    attributes:
+      label: Detalhes (opcional)
+      description: Explique o motivo se escolheu "Outro" ou se quiser dar mais contexto.
+    validations:
+      required: false

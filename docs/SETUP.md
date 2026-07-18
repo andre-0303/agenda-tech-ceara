@@ -57,3 +57,16 @@ Como o parsing real depende do payload de uma issue do GitHub, os testes usam fi
 ## Variáveis de ambiente
 
 Nenhuma variável sensível é necessária para desenvolvimento local — a automação de PR usa o `GITHUB_TOKEN` padrão fornecido pelo próprio GitHub Actions, sem configuração manual de secrets.
+
+## Configuração inicial do repositório (uma vez, se for você quem for hospedar)
+
+Os Issue Forms em `.github/ISSUE_TEMPLATE/` aplicam labels automaticamente (`labels:` no YAML), mas o GitHub só aplica labels que **já existem** no repositório — não os cria. Antes de abrir a primeira issue, crie estes labels (Settings → Labels, ou `gh label create`):
+
+- `evento`
+- `presencial`
+- `hibrido`
+- `online`
+- `deletar-evento`
+- `arquivar-evento`
+
+Sem eles, os workflows de `.github/workflows/` (que filtram por label) simplesmente não disparam.

@@ -70,3 +70,8 @@ Veja [`docs/SETUP.md`](docs/SETUP.md) para instalação, scripts disponíveis e 
 ## Licença
 
 MIT
+
+## Autores
+
+- [André Bandeira](https://github.com/andre-0303)
+- [Marcos Antônio](https://github.com/Marcossousadev)

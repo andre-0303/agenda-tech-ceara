@@ -11,6 +11,7 @@
     "add-event": "tsx src/add-event.ts",
     "remove-event": "tsx src/remove-event.ts",
     "archive-events": "tsx src/archive-events.ts",
+    "parse-issue": "tsx src/parse-issue.ts",
     "generate-readme": "tsx src/generate-readme.ts",
     "validate": "tsx src/validate-database.ts",
     "test": "vitest run",

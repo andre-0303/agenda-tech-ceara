@@ -1,0 +1,28 @@
+name: Boas-vindas para novos contribuidores
+
+on:
+  issues:
+    types: [opened]
+  pull_request_target:
+    types: [opened]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  boas-vindas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comentar na primeira contribuição
+        uses: actions/first-interaction@v1
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+          issue-message: |
+            Valeu por contribuir com o **Agenda Tech Ceará**! 🎉
+
+            Um bot vai validar as informações da sua issue e, se estiver tudo certo, abrir um Pull Request automaticamente. Um mantenedor revisa antes do merge — você aparece como autor do commit.
+
+            Dúvidas? Veja o [guia de contribuição](https://github.com/andre-0303/agenda-tech-ceara/blob/main/docs/CONTRIBUINDO.md).
+          pr-message: |
+            Valeu por contribuir com o **Agenda Tech Ceará**! 🎉 Um mantenedor vai revisar este Pull Request em breve.

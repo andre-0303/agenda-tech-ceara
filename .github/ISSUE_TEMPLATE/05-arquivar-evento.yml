@@ -1,0 +1,25 @@
+name: "📦 Arquivar Evento"
+description: Pedir o arquivamento antecipado de um evento ou ano que já passou.
+title: "[Arquivar] "
+labels: ["arquivar-evento"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        O arquivamento de anos anteriores já acontece automaticamente. Use este template só para pedir o arquivamento **antecipado** de um evento ou ano específico (ex: evento que já aconteceu mas o ano ainda não terminou).
+
+  - type: input
+    id: nome
+    attributes:
+      label: Nome do evento ou ano a arquivar
+      placeholder: "CaririJS Meetup #12 ou 2026"
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Motivo
+      placeholder: "O evento já aconteceu em [data] e não faz mais sentido aparecer na lista de próximos eventos."
+    validations:
+      required: true

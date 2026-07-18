@@ -1,0 +1,38 @@
+name: Gerar README
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/db/database.json"
+
+permissions:
+  contents: write
+
+jobs:
+  gerar-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Instalar pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Instalar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Instalar dependências
+        run: pnpm install --frozen-lockfile
+
+      - name: Gerar README.md a partir do database.json
+        run: pnpm generate-readme
+
+      - name: Commitar README.md atualizado
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "docs: atualiza README.md a partir do database.json"
+          file_pattern: README.md

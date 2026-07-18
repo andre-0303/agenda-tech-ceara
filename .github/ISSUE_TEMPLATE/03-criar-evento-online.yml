@@ -1,0 +1,91 @@
+name: "💙 Criar Evento — Online"
+description: Cadastrar um evento 100% online direcionado ao público do Ceará.
+title: "[Evento] "
+labels: ["evento", "online"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Preencha os campos abaixo. Veja as regras de curadoria em [`docs/CONTRIBUINDO.md`](../../blob/main/docs/CONTRIBUINDO.md) antes de enviar.
+
+  - type: input
+    id: nome
+    attributes:
+      label: Nome do evento
+      placeholder: "Live Node.js CE"
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Link oficial
+      description: Página de inscrição, transmissão ou post oficial da comunidade.
+      placeholder: "https://example.com/evento"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mes
+    attributes:
+      label: Mês
+      options:
+        - Janeiro
+        - Fevereiro
+        - Março
+        - Abril
+        - Maio
+        - Junho
+        - Julho
+        - Agosto
+        - Setembro
+        - Outubro
+        - Novembro
+        - Dezembro
+    validations:
+      required: true
+
+  - type: input
+    id: dias
+    attributes:
+      label: Dia(s) do mês
+      description: 'Para eventos de mais de um dia, separe por vírgula. Ex: "17" ou "17,18,19". Sem data definida ainda? Use o campo abaixo.'
+      placeholder: "17"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: ano
+    attributes:
+      label: Ano
+      options:
+        - "2026"
+        - "2027"
+        - "2028"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: sem-data
+    attributes:
+      label: Data ainda não definida
+      options:
+        - label: Ainda não há data definida para este evento (entrará como TBA até uma atualização futura).
+
+  - type: input
+    id: comunidade
+    attributes:
+      label: Comunidade organizadora (opcional)
+      placeholder: "Node.js Fortaleza"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmacao
+    attributes:
+      label: Confirmação
+      options:
+        - label: O evento tem relação com tecnologia e é majoritariamente direcionado ao público do Ceará.
+          required: true
+        - label: O link informado leva a uma página oficial do evento.
+          required: true

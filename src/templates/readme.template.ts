@@ -130,6 +130,8 @@ export function renderReadme(database: Database): string {
   <p><strong>Agenda colaborativa de eventos tech do Ceará</strong></p>
   <p>Lista viva de meetups, comunidades, workshops e conferências mantida via issues no GitHub</p>
 
+  <img src="https://img.shields.io/github/actions/workflow/status/andre-0303/agenda-tech-ceara/validate-database.yml?branch=main&style=flat-square&label=build" alt="Status do build" />
+  <img src="https://img.shields.io/github/license/andre-0303/agenda-tech-ceara?style=flat-square" alt="Licença MIT" />
   <img src="https://img.shields.io/badge/Node.js-20+-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js 20+" />
   <img src="https://img.shields.io/badge/pnpm-10-F69220?style=flat-square&logo=pnpm&logoColor=white" alt="pnpm 10" />
   <img src="https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 5" />
@@ -199,6 +201,6 @@ Veja [\`docs/SETUP.md\`](docs/SETUP.md) para instalação, scripts disponíveis 
 
 ## Licença
 
-MIT
+[MIT](LICENSE)
 `;
 }

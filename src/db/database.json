@@ -9,6 +9,16 @@
           "arquivado": false,
           "eventos": [
             {
+              "nome": "EXPOCELL Tecnologia",
+              "url": "https://expocell.com.br",
+              "tipo": "presencial",
+              "cidade": "Fortaleza",
+              "data": [
+                "11",
+                "12"
+              ]
+            },
+            {
               "nome": "Security Leaders Fortaleza",
               "url": "https://securityleaders.com.br/eventos/security-leaders-fortaleza-2026/",
               "cidade": "Fortaleza",
@@ -44,8 +54,8 @@
             {
               "nome": "Abrint Nordeste 2026",
               "url": "https://abrint.com.br/eventos/abrint-nordeste-2026/",
-              "tipo": "presencial",
               "cidade": "Fortaleza",
+              "tipo": "presencial",
               "comunidade": "Abrint",
               "data": [
                 "05"

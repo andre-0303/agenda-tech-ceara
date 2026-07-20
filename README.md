@@ -47,7 +47,7 @@ O `src/db/database.json` é a fonte única da verdade. O README atual e um event
 
 ## Status do banco
 
-Atualmente o projeto lista 5 evento(s) agendado(s) e 0 item(ns) em TBA.
+Atualmente o projeto lista 6 evento(s) agendado(s) e 0 item(ns) em TBA.
 
 ## Próximos eventos
 
@@ -55,6 +55,7 @@ Atualmente o projeto lista 5 evento(s) agendado(s) e 0 item(ns) em TBA.
 
 ### Setembro
 
+- **[EXPOCELL Tecnologia](https://expocell.com.br)** — dia 11, 12 ![presencial](https://img.shields.io/badge/presencial-2563EB?style=flat-square) · Fortaleza
 - **[Security Leaders Fortaleza](https://securityleaders.com.br/eventos/security-leaders-fortaleza-2026/)** — dia 23 ![presencial](https://img.shields.io/badge/presencial-2563EB?style=flat-square) · Fortaleza
 
 ### Outubro

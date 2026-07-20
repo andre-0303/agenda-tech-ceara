@@ -11,11 +11,20 @@
             {
               "nome": "EXPOCELL Tecnologia",
               "url": "https://expocell.com.br",
-              "tipo": "presencial",
               "cidade": "Fortaleza",
+              "tipo": "presencial",
               "data": [
                 "11",
                 "12"
+              ]
+            },
+            {
+              "nome": "SST Summit 2026 - A Era do Cuidado",
+              "url": "https://sstsummit.com.br",
+              "tipo": "presencial",
+              "cidade": "Fortaleza",
+              "data": [
+                "18"
               ]
             },
             {

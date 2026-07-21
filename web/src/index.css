@@ -1,30 +1,60 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
 @import "tailwindcss";
 
 @variant dark (&:where(.dark, .dark *));
 
 @theme {
   /* Design Fonts */
-  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Fraunces', 'Georgia', serif;
   --font-mono: 'JetBrains Mono', monospace;
 
-  /* Mockup Visual Palette */
-  --color-mockup-bg: #0b0c10;
-  --color-mockup-surface: #131620;
-  --color-mockup-card: #161922;
-  --color-mockup-border: #222634;
-  --color-mockup-orange: #ff7b25;
-  --color-mockup-orange-hover: #e86a17;
-  --color-mockup-orange-badge-bg: #382319;
+  /* "Pôr do sol no litoral" Visual Palette */
+  --color-mockup-bg: #130e0a;
+  --color-mockup-surface: #1e160f;
+  --color-mockup-card: #251b13;
+  --color-mockup-border: #4a3520;
+
+  --color-mockup-orange: #ff6a3d;
+  --color-mockup-orange-hover: #e8562a;
+  --color-mockup-orange-badge-bg: #3a2114;
+
+  --color-mockup-teal: #2bb8ac;
+  --color-mockup-teal-hover: #1f9c92;
+  --color-mockup-teal-badge-bg: #0f2e2b;
+
+  --color-mockup-sand: #f6ecda;
+  --color-mockup-paper: #fffaf1;
 }
 
 @layer base {
   body {
-    @apply font-sans transition-colors duration-300 bg-slate-50 dark:bg-mockup-bg text-slate-900 dark:text-slate-100;
+    @apply font-sans transition-colors duration-300 bg-mockup-sand dark:bg-mockup-bg text-stone-900 dark:text-stone-100;
+    position: relative;
   }
-  
+
   html {
     scroll-behavior: smooth;
+  }
+
+  /* Subtle paper grain for warmth/depth, sits above the bg color, below content */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.5;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
+  }
+
+  .dark body::before {
+    opacity: 0.22;
+  }
+
+  #root {
+    position: relative;
+    z-index: 1;
   }
 }
 
@@ -41,5 +71,84 @@
 }
 
 .animate-fade-in {
-  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation: fadeIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes riseIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-rise-in {
+  animation: riseIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+}
+
+/* Hard, offset "stamped paper" shadow instead of soft blur */
+.shadow-stamp {
+  box-shadow: 4px 4px 0 0 var(--color-mockup-border);
+}
+
+.dark .shadow-stamp {
+  box-shadow: 4px 4px 0 0 rgba(0, 0, 0, 0.45);
+}
+
+.shadow-stamp-sm {
+  box-shadow: 2px 2px 0 0 var(--color-mockup-border);
+}
+
+.dark .shadow-stamp-sm {
+  box-shadow: 2px 2px 0 0 rgba(0, 0, 0, 0.45);
+}
+
+/* Ticket-stub notches: circular cutouts on the left/right edge of event cards */
+.ticket-notch {
+  position: relative;
+}
+
+.ticket-notch::before,
+.ticket-notch::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  background: var(--color-mockup-sand);
+  border-radius: 999px;
+  transform: translateY(-50%);
+  border: 2px solid var(--color-mockup-border);
+  z-index: 2;
+}
+
+.dark .ticket-notch::before,
+.dark .ticket-notch::after {
+  background: var(--color-mockup-bg);
+}
+
+.ticket-notch::before {
+  left: -10px;
+}
+
+.ticket-notch::after {
+  right: -10px;
+}
+
+.ticket-divider {
+  background-image: linear-gradient(to bottom, var(--color-mockup-border) 60%, transparent 0%);
+  background-size: 2px 10px;
+  background-repeat: repeat-y;
+  width: 2px;
+}
+
+.ticket-divider-h {
+  background-image: linear-gradient(to right, var(--color-mockup-border) 60%, transparent 0%);
+  background-size: 10px 2px;
+  background-repeat: repeat-x;
+  height: 2px;
 }

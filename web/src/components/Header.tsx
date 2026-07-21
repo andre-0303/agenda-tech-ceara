@@ -57,49 +57,52 @@ export const Header: React.FC<HeaderProps> = ({ searchQuery, setSearchQuery }) =
   };
 
   return (
-    <header className="sticky top-0 z-50 py-3 bg-white/90 dark:bg-mockup-bg/90 backdrop-blur-md border-b border-slate-200 dark:border-mockup-border transition-colors duration-300">
+    <header className="sticky top-0 z-50 py-3 bg-mockup-paper/90 dark:bg-mockup-bg/90 backdrop-blur-md border-b-2 border-mockup-border/60 transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
         {/* Left: Brand logo */}
-        <a href="/" className="flex items-center gap-2.5 font-bold text-base text-slate-900 dark:text-white shrink-0 hover:opacity-90">
-           <img src={Logo} className="h-14 w-14" alt="logo" />
-          <span className="text-xl">Agenda Tech Ceará</span>
+        <a href="/" className="flex items-center gap-2.5 font-bold text-base text-stone-900 dark:text-white shrink-0 hover:opacity-90">
+           <img src={Logo} className="h-12 w-12" alt="logo" />
+          <span className="font-display text-xl italic tracking-tight">
+            Agenda Tech <span className="text-mockup-orange not-italic font-semibold">Ceará</span>
+          </span>
         </a>
 
         {/* Middle: Integrated Search Bar */}
         <div className="relative flex-1 max-w-md hidden sm:flex items-center">
-          <Search size={15} className="absolute left-3 text-slate-400 dark:text-slate-500 pointer-events-none" />
+          <Search size={15} className="absolute left-3 text-stone-400 dark:text-stone-500 pointer-events-none" />
           <input
             type="text"
             placeholder="Buscar eventos, comunidades..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full py-2 pl-9 pr-4 bg-slate-100 dark:bg-mockup-surface border placeholder:text-base text-base border-slate-200 dark:border-mockup-border rounded-lg text-slate-900 dark:text-slate-200 placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-1 focus:ring-mockup-orange focus:border-mockup-orange transition-all"
+            className="w-full py-2 pl-9 pr-4 bg-stone-100 dark:bg-mockup-surface border-2 placeholder:text-base text-base border-stone-200 dark:border-mockup-border rounded-lg text-stone-900 dark:text-stone-200 placeholder-stone-400 dark:placeholder-stone-500 focus:outline-none focus:ring-1 focus:ring-mockup-teal focus:border-mockup-teal transition-all"
             aria-label="Buscar eventos"
           />
         </div>
 
         {/* Right: Actions */}
-        <div className="flex items-center gap-4 text-xs font-medium text-slate-600 dark:text-slate-300">
+        <div className="flex items-center gap-4 text-xs font-medium text-stone-600 dark:text-stone-300">
           <a
             href="#comunidades"
             onClick={scrollToSection("comunidades")}
-            className="hover:text-mockup-orange text-base transition-colors hidden md:block"
+            className="hover:text-mockup-teal text-base transition-colors hidden md:block"
           >
             Comunidades
           </a>
           <a
-            href="#contribuidor"
-            onClick={scrollToSection("contribuidor")}
-            className="hover:text-mockup-orange text-base transition-colors hidden md:block"
+            href="https://github.com/andre-0303/agenda-tech-ceara/blob/main/docs/CONTRIBUINDO.md"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-mockup-teal text-base transition-colors hidden md:block"
           >
             Contribuir
           </a>
-          
+
           <a
             href="https://github.com/andre-0303/agenda-tech-ceara"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-slate-600 hidden md:block dark:text-slate-300 hover:text-mockup-orange transition-colors p-2"
+            className="text-stone-600 hidden md:block dark:text-stone-300 hover:text-mockup-teal transition-colors p-2"
             title="GitHub"
             aria-label="GitHub Repository"
           >
@@ -109,14 +112,14 @@ export const Header: React.FC<HeaderProps> = ({ searchQuery, setSearchQuery }) =
           {/* Theme Switcher Pill */}
           <button
             onClick={toggleTheme}
-            className="flex items-center gap-2 p-1 bg-slate-100 dark:bg-mockup-surface border border-slate-200 dark:border-mockup-border rounded-full cursor-pointer hover:border-slate-300 dark:hover:border-slate-700 transition-all"
+            className="flex items-center gap-2 p-1 bg-stone-100 dark:bg-mockup-surface border-2 border-stone-200 dark:border-mockup-border rounded-full cursor-pointer hover:border-stone-300 dark:hover:border-stone-700 transition-all"
             title={`Alternar tema`}
             aria-label="Toggle theme"
           >
-            <span className={`p-2 rounded-full ${theme === "dark" ? "bg-slate-800 text-amber-400" : "text-slate-400"}`}>
+            <span className={`p-2 rounded-full transition-colors ${theme === "dark" ? "bg-stone-800 text-mockup-orange" : "text-stone-400"}`}>
               <Moon size={15} />
             </span>
-            <span className={`p-2 rounded-full ${theme === "light" ? "bg-amber-500 text-white" : "text-slate-400"}`}>
+            <span className={`p-2 rounded-full transition-colors ${theme === "light" ? "bg-mockup-orange text-white" : "text-stone-400"}`}>
               <Sun size={15} />
             </span>
           </button>

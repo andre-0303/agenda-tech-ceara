@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Design Fonts */
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Mockup Visual Palette */
+  --color-mockup-bg: #0b0c10;
+  --color-mockup-surface: #131620;
+  --color-mockup-card: #161922;
+  --color-mockup-border: #222634;
+  --color-mockup-orange: #ff7b25;
+  --color-mockup-orange-hover: #e86a17;
+  --color-mockup-orange-badge-bg: #382319;
+}
+
+@layer base {
+  body {
+    @apply font-sans transition-colors duration-300 bg-slate-50 dark:bg-mockup-bg text-slate-900 dark:text-slate-100;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom FadeIn Animation Utilities */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

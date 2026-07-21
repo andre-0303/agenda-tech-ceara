@@ -47,11 +47,15 @@ O `src/db/database.json` é a fonte única da verdade. O README atual e um event
 
 ## Status do banco
 
-Atualmente o projeto lista 7 evento(s) agendado(s) e 0 item(ns) em TBA.
+Atualmente o projeto lista 8 evento(s) agendado(s) e 0 item(ns) em TBA.
 
 ## Próximos eventos
 
 ## 2026
+
+### Agosto
+
+- **[Startup ON](https://www.sympla.com.br/evento/startupon-fortaleza-ceara/3498868?mp_rloc=Congressos+e+Palestras&mp_rtil=Todos+os+eventos)** — dia 14 ![presencial](https://img.shields.io/badge/presencial-2563EB?style=flat-square) · Fortaleza · Abstartups
 
 ### Setembro
 

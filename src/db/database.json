@@ -5,6 +5,22 @@
       "arquivado": false,
       "meses": [
         {
+          "mes": "agosto",
+          "arquivado": false,
+          "eventos": [
+            {
+              "nome": "Startup ON",
+              "url": "https://www.sympla.com.br/evento/startupon-fortaleza-ceara/3498868?mp_rloc=Congressos+e+Palestras&mp_rtil=Todos+os+eventos",
+              "tipo": "presencial",
+              "cidade": "Fortaleza",
+              "comunidade": "Abstartups",
+              "data": [
+                "14"
+              ]
+            }
+          ]
+        },
+        {
           "mes": "setembro",
           "arquivado": false,
           "eventos": [
@@ -21,8 +37,8 @@
             {
               "nome": "SST Summit 2026 - A Era do Cuidado",
               "url": "https://sstsummit.com.br",
-              "tipo": "presencial",
               "cidade": "Fortaleza",
+              "tipo": "presencial",
               "data": [
                 "18"
               ]

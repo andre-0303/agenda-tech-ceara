@@ -18,7 +18,10 @@
     "test:watch": "vitest",
     "lint": "eslint .",
     "format": "prettier . --check",
-    "format:write": "prettier . --write"
+    "format:write": "prettier . --write",
+    "web:dev": "pnpm --dir web dev",
+    "web:build": "pnpm --dir web build",
+    "web:preview": "pnpm --dir web preview"
   },
   "dependencies": {
     "zod": "^4.1.0"

@@ -11,11 +11,21 @@
             {
               "nome": "Startup ON",
               "url": "https://www.sympla.com.br/evento/startupon-fortaleza-ceara/3498868?mp_rloc=Congressos+e+Palestras&mp_rtil=Todos+os+eventos",
-              "tipo": "presencial",
               "cidade": "Fortaleza",
+              "tipo": "presencial",
               "comunidade": "Abstartups",
               "data": [
                 "14"
+              ]
+            },
+            {
+              "nome": "Security BSides",
+              "url": "https://www.sympla.com.br/evento/security-bsides-fortaleza-2026/3494778?referrer=www.google.com&referrer=www.goog",
+              "tipo": "presencial",
+              "cidade": "Fortaleza",
+              "comunidade": "Universidade Estácio",
+              "data": [
+                "15"
               ]
             }
           ]

@@ -41,7 +41,7 @@ export const Hero: React.FC<HeroProps> = ({
         {/* Left Column: Title and Subtitle */}
         <div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-            Agenda Tech Ceará
+            Agenda Tech <span className="text-orange-400">Ceará</span>
           </h1>
           <p className="text-base text-slate-600 dark:text-slate-400 mt-2">
             Agenda colaborativa e open-source de eventos tech do Ceará.

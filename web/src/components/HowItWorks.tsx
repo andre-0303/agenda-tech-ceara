@@ -1,91 +1,87 @@
 import React from "react";
-import { Plus, Wifi, Laptop, HelpCircle, FileText, Bot, CheckCircle } from "lucide-react";
+import { ArrowRight, CheckCircle2, GitPullRequest, Rocket } from "lucide-react";
+
+const GithubIcon: React.FC<{ size: number }> = ({ size }) => (
+  <svg
+    viewBox="0 0 24 24"
+    width={size}
+    height={size}
+    stroke="currentColor"
+    strokeWidth="2"
+    fill="none"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    color="oklch(75% 0.183 55.934"
+  >
+    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+    <path d="M9 18c-4.51 2-5-2-7-2" />
+  </svg>
+);
 
 export const HowItWorks: React.FC = () => {
   return (
-    <section id="contribuidor" className="flex flex-col gap-8 animate-fade-in [animation-delay:0.3s]">
-      <h2 className="text-3xl md:text-4xl font-bold text-center my-5 bg-gradient-to-r from-slate-900 via-slate-800 to-slate-700 dark:from-white dark:via-slate-200 dark:to-slate-400 bg-clip-text text-transparent">
+    <section id="contribuidor" className="my-12 py-8 border-t border-slate-200 dark:border-mockup-border/60 animate-fade-in">
+      <h2 className="text-3xl mb-15 font-bold text-center text-slate-900 dark:text-white">
         Como funciona a contribuição?
       </h2>
-      
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 relative">
-        <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 flex flex-col gap-3 items-center text-center shadow-sm hover:shadow-md hover:border-ceara-orange/50 transition-all duration-200">
-          <div className="w-10 h-10 rounded-full bg-gradient-to-r from-ceara-orange to-ceara-amber text-white font-extrabold text-lg flex items-center justify-center shadow-glow">
-            1
+
+      <div className="flex flex-col md:flex-row items-center justify-between gap-8 md:gap-4 max-w-5xl mx-auto">
+        {/* Step 1 */}
+        <div className="flex flex-col items-center text-center flex-1">
+          <div className="w-14 h-14 rounded-full bg-slate-100 dark:bg-[#1a1d28] border border-orange-400 flex items-center justify-center text-slate-800 dark:text-slate-200 shadow-xs">
+            <GithubIcon size={24} />
           </div>
-          <FileText size={32} className="text-ceara-orange my-1" />
-          <h3 className="text-lg font-bold text-slate-900 dark:text-white">Abra uma Issue</h3>
-          <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-            Escolha o template correto de acordo com a modalidade do seu evento (Presencial, Online ou Híbrido) no GitHub.
+          <h3 className="font-bold text-lg text-slate-900 dark:text-white mt-3">
+            (1) Abra uma Issue
+          </h3>
+          <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 max-w-[180px] leading-relaxed">
+            Abra uma Issue - GitHub issue contribuindo.
           </p>
         </div>
 
-        <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 flex flex-col gap-3 items-center text-center shadow-sm hover:shadow-md hover:border-ceara-orange/50 transition-all duration-200">
-          <div className="w-10 h-10 rounded-full bg-gradient-to-r from-ceara-orange to-ceara-amber text-white font-extrabold text-lg flex items-center justify-center shadow-glow">
-            2
+        <ArrowRight size={20} className="text-orange-400 hidden md:block shrink-0" />
+
+        {/* Step 2 */}
+        <div className="flex flex-col items-center text-center flex-1">
+          <div className="w-14 h-14 rounded-full bg-slate-100 dark:bg-[#1a1d28] border border-orange-400 flex items-center justify-center text-slate-800 dark:text-slate-200 shadow-xs">
+            <CheckCircle2 size={24} className="text-orange-400"/>
           </div>
-          <HelpCircle size={32} className="text-ceara-amber my-1" />
-          <h3 className="text-lg font-bold text-slate-900 dark:text-white">Preencha os Dados</h3>
-          <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-            Forneça as informações obrigatórias como nome, URL de inscrição, data, cidade e comunidade organizadora.
+          <h3 className="font-bold text-lg text-slate-900 dark:text-white mt-3">
+            (2) Auto-validação
+          </h3>
+          <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 max-w-[180px] leading-relaxed">
+            Auto validação com schema Zod e regras.
           </p>
         </div>
 
-        <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 flex flex-col gap-3 items-center text-center shadow-sm hover:shadow-md hover:border-ceara-orange/50 transition-all duration-200">
-          <div className="w-10 h-10 rounded-full bg-gradient-to-r from-ceara-orange to-ceara-amber text-white font-extrabold text-lg flex items-center justify-center shadow-glow">
-            3
+        <ArrowRight size={20} className="text-orange-400 hidden md:block shrink-0" />
+
+        {/* Step 3 */}
+        <div className="flex flex-col items-center text-center flex-1">
+          <div className="w-14 h-14 rounded-full bg-slate-100 dark:bg-[#1a1d28] border border-orange-400 flex items-center justify-center text-slate-800 dark:text-slate-200 shadow-xs">
+            <GitPullRequest size={24} className="text-orange-400" />
           </div>
-          <Bot size={32} className="text-ceara-blue my-1" />
-          <h3 className="text-lg font-bold text-slate-900 dark:text-white">Automação de PR</h3>
-          <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-            Nossos robôs validam os dados automaticamente usando Zod, inserem no banco JSON e criam um Pull Request.
+          <h3 className="font-bold text-lg text-slate-900 dark:text-white mt-3">
+            (3) Pull Request
+          </h3>
+          <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 max-w-[180px] leading-relaxed">
+            O bot gera automaticamente o Pull Request.
           </p>
         </div>
 
-        <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 flex flex-col gap-3 items-center text-center shadow-sm hover:shadow-md hover:border-ceara-orange/50 transition-all duration-200">
-          <div className="w-10 h-10 rounded-full bg-gradient-to-r from-ceara-orange to-ceara-amber text-white font-extrabold text-lg flex items-center justify-center shadow-glow">
-            4
-          </div>
-          <CheckCircle size={32} className="text-ceara-orange my-1" />
-          <h3 className="text-lg font-bold text-slate-900 dark:text-white">Evento no Ar!</h3>
-          <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-            Após a rápida aprovação dos mantenedores, o Pull Request é mesclado e o site/README são atualizados sozinhos.
-          </p>
-        </div>
-      </div>
+        <ArrowRight size={20} className="text-orange-400 hidden md:block shrink-0" />
 
-      <div className="text-center mt-2">
-        <h4 className="text-sm font-semibold mb-4 text-slate-600 dark:text-slate-400">
-          Selecione a modalidade para cadastrar seu evento agora:
-        </h4>
-        <div className="flex flex-wrap justify-center gap-3">
-          <a
-            href="https://github.com/andre-0303/agenda-tech-ceara/issues/new?template=01-criar-evento-presencial.yml"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-xs bg-gradient-to-r from-ceara-orange to-ceara-amber text-white shadow-glow hover:shadow-glow-hover hover:-translate-y-0.5 transition-all duration-200 cursor-pointer"
-          >
-            <Plus size={16} />
-            Evento Presencial
-          </a>
-          <a
-            href="https://github.com/andre-0303/agenda-tech-ceara/issues/new?template=02-criar-evento-hibrido.yml"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-xs bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800 hover:border-slate-300 dark:hover:border-slate-700 hover:-translate-y-0.5 transition-all duration-200 cursor-pointer"
-          >
-            <Laptop size={16} />
-            Evento Híbrido
-          </a>
-          <a
-            href="https://github.com/andre-0303/agenda-tech-ceara/issues/new?template=03-criar-evento-online.yml"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-xs bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800 hover:border-slate-300 dark:hover:border-slate-700 hover:-translate-y-0.5 transition-all duration-200 cursor-pointer"
-          >
-            <Wifi size={16} />
-            Evento Online
-          </a>
+        {/* Step 4 */}
+        <div className="flex flex-col items-center text-center flex-1">
+          <div className="w-14 h-14 rounded-full bg-slate-100 dark:bg-[#1a1d28] border border-orange-400 flex items-center justify-center text-slate-800 dark:text-slate-200 shadow-xs">
+            <Rocket size={24} className="text-orange-400" />
+          </div>
+          <h3 className="font-bold text-lg text-slate-900 dark:text-white mt-3">
+            (4) Live no Portal!
+          </h3>
+          <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 max-w-[180px] leading-relaxed">
+            Após o merge, tudo fica visível no portal!
+          </p>
         </div>
       </div>
     </section>
